@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://hakanyilmazresearch.github.io/hakanyilmaz.github.io//sitemap.xml
